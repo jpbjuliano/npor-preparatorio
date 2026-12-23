@@ -1,8 +1,8 @@
-# Central NPOR 2027 — v0.2
+# Central NPOR 2027 — v0.3
 Aplicação independente, inspirada na documentação do [Treinamento Idiomas 222](https://github.com/jpbjuliano/treinamento-idiomas-222).
 
 ## Recursos
-12 questões autorais, trilhas Base/Alvo/Desafio, treino comentado, simulado com gabarito ao finalizar, diagnóstico por assunto, revisão de erros, modo foco, diagrama SVG e oficina de redação. Histórico local por tentativa, sem dados pessoais no servidor.
+24 questões autorais, trilhas Base/Alvo/Desafio, treino comentado, simulado com gabarito ao finalizar, diagnóstico por assunto, revisão de erros, modo foco, diagrama SVG e oficina de redação. Histórico local por tentativa, sem dados pessoais no servidor.
 
 ## Executar
 Abra index.html ou execute `python3 -m http.server 8000`.
@@ -11,4 +11,7 @@ Abra index.html ou execute `python3 -m http.server 8000`.
 Settings > Pages > Deploy from a branch > main > / (root).
 
 ## Limitações
-Banco demonstrativo, três alternativas por questão, não validado contra edital 2027. Testes de navegador pendentes. Cronômetro, revisão espaçada, gráfico temporal, exportação e ampliação do banco são próximos passos.
+Banco demonstrativo, três ou cinco alternativas por questão, não validado contra edital 2027. Testes de navegador pendentes. Cronômetro, revisão espaçada, gráfico temporal, exportação e ampliação do banco são próximos passos.
+
+## V0.3
+Menu com ícones por disciplina e redação. Teste de conhecimentos com oito questões (duas por disciplina), sorteio sem repetição interna, preferência por questões ausentes no teste anterior, alternativas embaralhadas e histórico dos últimos dez resultados exibidos. Mantém a chave de histórico anterior. Banco autoral demonstrativo; testes de navegador pendentes.
