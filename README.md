@@ -18,3 +18,6 @@ Menu com ícones por disciplina e redação. Teste de conhecimentos com oito que
 
 ## V0.4 — 2026-12-26
 Tema escuro padrão; central de conteúdos por disciplina com prioridades pedagógicas preliminares; seção de gabaritos por ano. Gabarito 2021 CPOR/SP transcrito de cópia pública (Scribd EI-CS-2021), sem autenticação ou correspondência confirmada com o PDF enviado. Demais anos pendentes. PDFs digitalizados sem texto útil; análise quantitativa integral e programa oficial local 2027 não confirmados. Recorrência observada em exemplares públicos: FEB em 2018/2020, álgebra e geometria em 2019/2020. Fontes: https://alunomilitar.com.br/provas-anteriores-cpor-npor/ e https://alunomilitar.com.br/o-que-cai-na-prova-do-cpor/. Testes de navegador e implantação pendentes.
+
+## V0.5 — 2026-12-26
+Seção Provas antigas: seis links diretos para cadernos modelo 2 do Aluno Militar (2016, 2018–2022), gabaritos recolhíveis de 2019 e 2021 com 40 respostas cada, provisórios e sem correspondência integral confirmada. Quatro gabaritos pendentes. PDFs não hospedados no repositório. Validação estrutural: seis cards e dois grids de respostas; teste de navegador e publicação pendentes. Fonte: https://alunomilitar.com.br/provas-anteriores-cpor-npor/.
