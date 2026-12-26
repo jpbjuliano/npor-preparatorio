@@ -24,3 +24,6 @@ Seção Provas antigas: seis links diretos para cadernos modelo 2 do Aluno Milit
 
 ## V0.5.1
 Removida a oficina de redação e seu atalho do menu por solicitação do usuário. Mantido o roteiro teórico de redação na central de conteúdos. Verificação estrutural realizada; publicação e teste de navegador não verificados.
+
+## V0.5.2
+Provas antigas ordenadas por ano decrescente (2022, 2021, 2020, 2019, 2018, 2016), preservando os respectivos links e gabaritos. Publicação ainda não verificada.
