@@ -27,3 +27,6 @@ Removida a oficina de redação e seu atalho do menu por solicitação do usuár
 
 ## V0.5.2
 Provas antigas ordenadas por ano decrescente (2022, 2021, 2020, 2019, 2018, 2016), preservando os respectivos links e gabaritos. Publicação ainda não verificada.
+
+## V0.6 — redesign visual
+Tema escuro azul-acinzentado com verde suave, navegação por âncoras, cabeçalho de destaque, cartões responsivos, conteúdos recolhíveis, foco visível e respeito à preferência de movimento reduzido. JavaScript preservado integralmente; seis provas e dois gabaritos provisórios mantidos. Validação estrutural realizada; teste visual em navegador e publicação não verificados. Inspiração em padrões gerais de plataformas de concursos, sem copiar marca específica.
