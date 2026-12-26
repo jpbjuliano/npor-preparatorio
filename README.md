@@ -21,3 +21,6 @@ Tema escuro padrão; central de conteúdos por disciplina com prioridades pedag�
 
 ## V0.5 — 2026-12-26
 Seção Provas antigas: seis links diretos para cadernos modelo 2 do Aluno Militar (2016, 2018–2022), gabaritos recolhíveis de 2019 e 2021 com 40 respostas cada, provisórios e sem correspondência integral confirmada. Quatro gabaritos pendentes. PDFs não hospedados no repositório. Validação estrutural: seis cards e dois grids de respostas; teste de navegador e publicação pendentes. Fonte: https://alunomilitar.com.br/provas-anteriores-cpor-npor/.
+
+## V0.5.1
+Removida a oficina de redação e seu atalho do menu por solicitação do usuário. Mantido o roteiro teórico de redação na central de conteúdos. Verificação estrutural realizada; publicação e teste de navegador não verificados.
